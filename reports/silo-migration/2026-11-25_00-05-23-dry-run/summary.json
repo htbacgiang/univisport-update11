@@ -1,0 +1,22 @@
+{
+  "mode": "dry-run",
+  "postsInDb": 94,
+  "csvRows": 131,
+  "matchedPosts": 93,
+  "postsToWrite": 0,
+  "fieldsToWrite": 0,
+  "postsAlreadyUpToDate": 93,
+  "conflicts": 0,
+  "unclassifiedPosts": 1,
+  "csvUnmatched": 0,
+  "csvLocationMismatch": 0,
+  "csvAliasRowsSkipped": 3,
+  "csvNonPostRows": 35,
+  "parentWarnings": 0,
+  "publicUrlCollisions": [],
+  "idempotency": {
+    "secondRunFieldsToWrite": 0,
+    "secondRunConflicts": 0,
+    "ok": true
+  }
+}

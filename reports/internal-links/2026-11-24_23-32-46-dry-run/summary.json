@@ -1,0 +1,19 @@
+{
+  "mode": "dry-run",
+  "checkLive": true,
+  "linksFlagged": 60,
+  "toReplace": 54,
+  "documentsToChange": 41,
+  "documentsToChangeByCollection": {
+    "posts": 36,
+    "products": 5
+  },
+  "structureCheck": "ok (content ngoài giá trị href giữ nguyên cho mọi document)",
+  "byStatus": {
+    "redirect": 54,
+    "not_found": 6
+  },
+  "reportOnlyByCollection": {
+    "posts": 6
+  }
+}

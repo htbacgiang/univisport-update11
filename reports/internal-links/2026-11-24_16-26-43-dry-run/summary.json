@@ -1,0 +1,14 @@
+{
+  "mode": "dry-run",
+  "linksFlagged": 60,
+  "toReplace": 46,
+  "documentsToChange": 36,
+  "byStatus": {
+    "redirect": 54,
+    "not_found": 6
+  },
+  "reportOnlyByCollection": {
+    "posts": 6,
+    "products": 8
+  }
+}

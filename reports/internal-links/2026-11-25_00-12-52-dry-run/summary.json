@@ -1,0 +1,15 @@
+{
+  "mode": "dry-run",
+  "checkLive": false,
+  "linksFlagged": 6,
+  "toReplace": 0,
+  "documentsToChange": 0,
+  "documentsToChangeByCollection": {},
+  "structureCheck": "ok (content ngoài giá trị href giữ nguyên cho mọi document)",
+  "byStatus": {
+    "not_found": 6
+  },
+  "reportOnlyByCollection": {
+    "posts": 6
+  }
+}
