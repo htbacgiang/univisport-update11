@@ -286,6 +286,8 @@ const FAQComponent = ({ items }) => {
                   }`}
                 >
                   <button
+                    type="button"
+                    id={`faq-question-${index}`}
                     className="w-full p-4 lg:p-5 text-left transition-all duration-300 hover:bg-white/50"
                     onClick={() => toggleFAQ(index)}
                     aria-expanded={isItemExpanded}
@@ -309,6 +311,9 @@ const FAQComponent = ({ items }) => {
 
                   {/* Nội dung câu trả lời + Video phát trực tiếp trên Mobile */}
                   <div
+                    id={`faq-answer-${index}`}
+                    role="region"
+                    aria-labelledby={`faq-question-${index}`}
                     className={`overflow-hidden transition-all duration-300 ${
                       isItemExpanded
                         ? "max-h-[800px] opacity-100"
